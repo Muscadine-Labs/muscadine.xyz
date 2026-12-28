@@ -15,7 +15,7 @@ const LegalPage: React.FC = () => {
           <h1 className="text-4xl font-light text-gray-900 mb-4 font-serif border-b-2 border-gray-200 pb-4">
             Legal Disclaimer
           </h1>
-          <p className="text-gray-600 italic mb-8">Last updated: November 2026</p>
+          <p className="text-gray-600 italic mb-8">Last updated: December 2026</p>
 
           <div className="bg-gray-50 border border-gray-200 p-6 mb-8 rounded-sm">
             <p className="text-gray-800 font-semibold mb-2">
@@ -88,10 +88,8 @@ const LegalPage: React.FC = () => {
 
           <section className="mb-8">
             <h2 className={SECTION_HEADING}>6. Contact</h2>
-            <p className="text-gray-700"><strong>Email:</strong>{' '}
-              <a href="mailto:muscadinelabs@gmail.com" className="text-blue-600 hover:text-blue-700 underline">
-                muscadinelabs@gmail.com
-              </a>
+            <p className="text-gray-700">
+              Muscadine is a personal project with no contact address and no support.
             </p>
           </section>
 
