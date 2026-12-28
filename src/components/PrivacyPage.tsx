@@ -31,7 +31,7 @@ const PrivacyPage: React.FC = () => {
               <li><strong>No analytics:</strong> the sites use no analytics, tracking pixels or advertising cookies, and the app turns off Reown&apos;s optional wallet-connect analytics (see section 2 for the events Reown always receives).</li>
               <li><strong>Server logs:</strong> our hosting provider (Vercel) keeps standard request logs, such as IP address, browser and time, for a short period.</li>
               <li><strong>Wallet address:</strong> when you connect a wallet to app.muscadine.xyz, the app reads that public address&apos;s balances and vault positions. We do not tie it to your name or store it in a database.</li>
-              <li><strong>Email:</strong> if you email us, we keep your message and address to reply.</li>
+              <li><strong>Email:</strong> if you emailed us in the past, we may still have your message and address.</li>
             </ul>
           </section>
 
