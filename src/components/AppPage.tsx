@@ -51,11 +51,7 @@ export default function AppPage() {
           <Link href="/terms" className="text-blue-600 underline">
             Terms of Use
           </Link>{' '}
-          before using a vault. For any questions,{' '}
-          <Link href="/contact" className="text-blue-600 underline">
-            Contact
-          </Link>{' '}
-          us.
+          before using a vault.
         </p>
       </div>
 

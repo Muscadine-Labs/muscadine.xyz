@@ -15,7 +15,7 @@ const PrivacyPage: React.FC = () => {
           <h1 className="text-4xl font-light text-gray-900 mb-4 font-serif border-b-2 border-gray-200 pb-4">
             Privacy Policy
           </h1>
-          <p className="text-gray-600 italic mb-8">Last updated: November 2026</p>
+          <p className="text-gray-600 italic mb-8">Last updated: December 2026</p>
 
           <div className="bg-gray-50 border border-gray-200 p-6 mb-8 rounded-sm">
             <p className="text-gray-800">
@@ -87,12 +87,8 @@ const PrivacyPage: React.FC = () => {
           <section className="mb-8">
             <h2 className={SECTION_HEADING}>7. Changes and contact</h2>
             <p className={BODY}>
-              We may update this policy and will change the date above when we do. To ask about or delete anything
-              you sent us, email{' '}
-              <a href="mailto:muscadinelabs@gmail.com" className="text-blue-600 hover:text-blue-700 underline">
-                muscadinelabs@gmail.com
-              </a>
-              . See also the <Link href="/terms" className="text-blue-600 underline">Terms of Use</Link>.
+              We may update this policy and will change the date above when we do. Muscadine has no
+              contact address. See also the <Link href="/terms" className="text-blue-600 underline">Terms of Use</Link>.
             </p>
           </section>
 

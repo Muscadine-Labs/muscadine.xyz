@@ -31,7 +31,8 @@ A personal, non-commercial project (the LLC is dissolved). Copy never mentions s
 ## Vaults page rules
 
 - The vaults and app.muscadine.xyz are still in use. This site must not link to app.muscadine.xyz. There is no Open App button.
-- Copy matches Legal / Terms / Risk: own funds; on-chain deposit access may be limited; yields not guaranteed; 0% performance/management fees; link Risk, Legal, Terms, and Contact.
+- Copy matches Legal / Terms / Risk: own funds; on-chain deposit access may be limited; yields not guaranteed; 0% performance/management fees; link Risk, Legal, and Terms.
+- No contact email anywhere on the site or in the repo. `/contact` says there is no contact address or support.
 
 ## Self-custody page
 
